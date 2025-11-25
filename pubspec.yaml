@@ -1,0 +1,17 @@
+name: entao_modbus
+description: Modbus request and response.
+version: 1.0.0
+repository: https://github.com/yangentao/entao_modbus
+homepage: https://github.com/yangentao/entao_modbus
+
+environment:
+  sdk: ^3.6.0
+resolution: workspace
+
+# Add regular dependencies here.
+dependencies:
+  # path: ^1.9.0
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6
